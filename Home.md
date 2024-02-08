@@ -7,7 +7,7 @@
 </head>
 <body>
 
-<h1><p> A System that helps households manage their food inventory, suggesting recipes based on what's available, alerting on expiry dates, and creating shopping lists to replenish stocks efficiently </h1>
+<h1><p> A System that helps users manage their food inventory, suggesting recipes based on what's available, notifying about expiry dates, and creating shopping lists to replenish stocks efficiently </h1>
 
 <h1> TEAM MEMBERS</h1>
 <h2> Hemanvitha Mylapalli</h2>
