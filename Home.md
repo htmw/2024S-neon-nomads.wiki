@@ -1,4 +1,4 @@
-# KITCHENSYNC
+# KitchenSync
 
 ***
 
