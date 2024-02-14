@@ -84,10 +84,10 @@ An overview of how you are going to implement this project goes here
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](Persona 1.pdf)
+[Persona 1.pdf]()
 <br/>
-[Persona 2](Persona 2.pdf)
+[Persona 2.pdf]()
 <br/> 
-[Persona 3](Persona 3. pdf)
+[Persona 3.pdf]()
 <br/>
-[Persona 4](Persona 4.pdf)
+[Persona 4.pdf]()
