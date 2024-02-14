@@ -4,7 +4,7 @@
 
 ## Project Description
 
-Your Project Description goes here.
+KitchenSync is designed for busy individuals, families, and small firms that struggle to keep their pantries organized and cut down on food waste. This trailblazing system offers improved pantry management and meal planning, suggests recipes with what you have, and notifies you about the shelf life of your food items.  Unlike other traditional inventory systems and shopping list apps,  KitchenSync adjusts to your dietary preferences and schedules by making use of readily available ingredients to simplify the meal preparation process.
 
 ***
 
@@ -13,17 +13,17 @@ Your Project Description goes here.
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="/Users/hemanvithamylapalli/Downloads/Hemanvitha.jpg" width="250"><br />Hemanvitha Mylapalli(<a href="mailto:student pace email id)">hm18290n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Yuga Kapil Krishna Maytharametla(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Neha Srinivasaiah(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Yuga Kapil Krishna Maytharametla(<a href="mailto:student pace email id">ym17761n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Neha Srinivasaiah(<a href="mailto:student pace email id">ns4177n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Shashank Akavaram(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Sasank Chaudhary(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">student pace email id</a>)</td> 
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Shashank Akavaram(<a href="mailto:student pace email id">sa66081n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Sasank Chaudhary(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc97507n@pace.edu</a>)</td> 
   </tr>
 <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Bala Sahithi Kamana(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Aditya Nitin Gadhave(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Bala Sahithi Kamana(<a href="mailto:student pace email id">bk76557n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Aditya Nitin Gadhave(<a href="mailto:student pace email id">ag92338n@pace.edu</a>)</td>
   </tr>
 </table>
 
@@ -38,10 +38,24 @@ An overview of how you are going to implement this project goes here
 
 ### Languages and Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" />
+          
+          
+          
+          
+          
+          
+          
+          
 
-For icons please refer - https://devicon.dev 
- 
+
 ***
 
 
