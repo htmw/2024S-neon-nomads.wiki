@@ -12,18 +12,18 @@ KitchenSync is designed for busy individuals, families, and small firms that str
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Hemanvitha.jpg" width="250"><br />Hemanvitha Mylapalli(<a href="mailto:student pace email id)">hm18290n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Yuga Kapil Krishna Maytharametla(<a href="mailto:student pace email id">ym17761n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Neha Srinivasaiah(<a href="mailto:student pace email id">ns4177n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Team Members/Hemanvitha.jpg" width="250"><br />Hemanvitha Mylapalli(<a href="mailto:student pace email id)">hm18290n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Team Members/" width="250"><br />Yuga Kapil Krishna Maytharametla(<a href="mailto:student pace email id">ym17761n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Team Members/" width="250"><br />Neha Srinivasaiah(<a href="mailto:student pace email id">ns4177n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Shashank Akavaram(<a href="mailto:student pace email id">sa66081n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="sasank.jpg" width="250"><br />Sasank Chaudhary(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc97507n@pace.edu</a>)</td> 
+    <td align="center" valign="center"><img src="Team Members/" width="250"><br />Shashank Akavaram(<a href="mailto:student pace email id">sa66081n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Team Members/Sasank.jpg" width="250"><br />Sasank Chaudhary(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Team Members/sujitha.jpg" width="250"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc97507n@pace.edu</a>)</td> 
   </tr>
 <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Bala Sahithi Kamana(<a href="mailto:student pace email id">bk76557n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Aditya Nitin Gadhave(<a href="mailto:student pace email id">ag92338n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Team Members/Sahithi.jpg" width="250"><br />Bala Sahithi Kamana(<a href="mailto:student pace email id">bk76557n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Team Members/" width="250"><br />Aditya Nitin Gadhave(<a href="mailto:student pace email id">ag92338n@pace.edu</a>)</td>
   </tr>
 </table>
 
