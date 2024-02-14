@@ -84,10 +84,10 @@ An overview of how you are going to implement this project goes here
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1.pdf]()
+[Personas/Cael.pdf]()
 <br/>
-[Persona 2.pdf]()
+[Personas/Zhou.pdf]()
 <br/> 
-[Persona 3.pdf]()
+[Personas/Michelle.pdf]()
 <br/>
-[Persona 4.pdf]()
+[Personas/Diego.pdf]()
