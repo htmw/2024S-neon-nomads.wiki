@@ -12,10 +12,9 @@ KitchenSync is designed for busy individuals, families, and small firms that str
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <div style="text-align: center; margin-bottom: 20px;">
-    <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Hemanvitha.jpg" width="250" alt="Hemanvitha Mylapalli">
-    <br>Hemanvitha Mylapalli (<a href="mailto:hm18290n@pace.edu">hm18290n@pace.edu</a>)
-  </div>
+
+
+ <td align="center" valign="center"><img src="Team Members/](https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Hemanvitha.jpg" width="250"><br />Hemanvitha Mylapalli(<a href="hm18290n@pace.edu">hm18290n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Team Members/" width="250"><br />Yuga Kapil Krishna Maytharametla(<a href="mailto:student pace email id">ym17761n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Team Members/" width="250"><br />Neha Srinivasaiah(<a href="mailto:student pace email id">ns4177n@pace.edu</a>)</td>
   </tr>
