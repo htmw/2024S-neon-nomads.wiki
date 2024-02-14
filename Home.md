@@ -21,7 +21,7 @@ KitchenSync is designed for busy individuals, families, and small firms that str
   <tr>
     <td align="center" valign="center"><img src="Team Members/" width="250"><br />Shashank Akavaram(<a href="mailto:student pace email id">sa66081n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Team Members/Sasank.jpg" width="250"><br />Sasank Chaudhary(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Team Members/sujitha.jpg" width="250"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc97507n@pace.edu</a>)</td> 
+    <td align="center" valign="center"><img src="Team Members/sujitha.jpg" width="250"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc87507n@pace.edu</a>)</td> 
   </tr>
 <tr>
     <td align="center" valign="center"><img src="Team Members/Sahithi.jpg" width="250"><br />Bala Sahithi Kamana(<a href="mailto:student pace email id">bk76557n@pace.edu</a>)</td>
