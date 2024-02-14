@@ -12,13 +12,13 @@ KitchenSync is designed for busy individuals, families, and small firms that str
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="/Users/hemanvithamylapalli/Downloads/Hemanvitha.jpg" width="250"><br />Hemanvitha Mylapalli(<a href="mailto:student pace email id)">hm18290n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Hemanvitha.jpg" width="250"><br />Hemanvitha Mylapalli(<a href="mailto:student pace email id)">hm18290n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Yuga Kapil Krishna Maytharametla(<a href="mailto:student pace email id">ym17761n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Neha Srinivasaiah(<a href="mailto:student pace email id">ns4177n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Shashank Akavaram(<a href="mailto:student pace email id">sa66081n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Sasank Chaudhary(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="sasank.jpg" width="250"><br />Sasank Chaudhary(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc97507n@pace.edu</a>)</td> 
   </tr>
 <tr>
@@ -84,8 +84,10 @@ An overview of how you are going to implement this project goes here
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](Persona 1.pdf)
 <br/>
-[Persona 2]()
+[Persona 2](Persona 2.pdf)
 <br/> 
-[Persona 3]()
+[Persona 3](Persona 3. pdf)
+<br/>
+[Persona 4](Persona 4.pdf)
