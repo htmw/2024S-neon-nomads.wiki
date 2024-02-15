@@ -73,11 +73,11 @@ An overview of how you are going to implement this project goes here
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Completed Tasks]()
+1. [Sprint 1 Completed Tasks](https://github.com/htmw/2024S-neon-nomads/blob/main/schedulee.png)
 
 ### Team Working Agreement
 
-[TeamWorkingAgreement.pdf](https://github.com/htmw/2024S-neon-nomads/blob/main/TeamWorkingAgreement.pdf) | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[TeamWorkingAgreement.pdf](https://github.com/htmw/2024S-neon-nomads/blob/main/TeamWorkingAgreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/TeamWorkingAgreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
