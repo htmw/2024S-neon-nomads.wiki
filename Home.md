@@ -86,10 +86,10 @@ An overview of how you are going to implement this project goes here
 ## Additional Project Artifacts
 
 ### Product Personas
-[Personas/Cael.pdf]()
+[Persona 1](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Cael.pdf)
 <br/>
-[Personas/Zhou.pdf]()
+[Persona 2](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Zhou.pdf)
 <br/> 
-[Personas/Michelle.pdf]()
+[Persona 3](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Michelle.pdf)
 <br/>
-[Personas/Diego.pdf]()
+[Persona 4](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Diego.pdf)
