@@ -66,7 +66,7 @@ An overview of how you are going to implement this project goes here
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]() 
+1. [Watch Deliverable 1 Presentation Video](Deliverable1_Video.mp4) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
