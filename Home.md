@@ -67,8 +67,8 @@ An overview of how you are going to implement this project goes here
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video](https://github.com/htmw/2024S-neon-nomads/blob/main/Deliverable1_Video.mp4) 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/)
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks
