@@ -1,4 +1,5 @@
-# KitchenSync
+# <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync Logo.webp" width="250" height = "400">
+KitchenSync
 
 ***
 
@@ -72,7 +73,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video](https://github.com/htmw/2024S-neon-nomads/blob/main/Deliverable1_Video.mp4) 
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
