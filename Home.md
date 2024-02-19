@@ -40,12 +40,12 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ### Programming Languages and Frameworks
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height = "10%" width = "10%" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height = "10%" width = "10%" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"  height = "10%" width = "10%" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height = "10%" width = "10%" />/t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height = "10%" width = "10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"  height = "10%" width = "10%" /></t>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg"  height = "10%" width = "10%" /></t>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height = "10%" width = "10%" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"  height = "10%" width = "10%" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height = "10%" width = "10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"  height = "10%" width = "10%" /></t>
 
 
           
@@ -60,11 +60,11 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
  
 ### Tools          
           
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"  height = "10%" width = "10%" />     
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height = "10%" width = "10%" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" height = "10%" width = "10%" />
-<img src="https://github.com/htmw/2024S-neon-nomads/blob/main/github.png" height = "10%" width ="10%" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height = "10%" width = "10%" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"  height = "10%" width = "10%" /> </t>    
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height = "10%" width = "10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" height = "10%" width = "10%" /></t>
+<img src="https://github.com/htmw/2024S-neon-nomads/blob/main/github.png" height = "10%" width ="10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height = "10%" width = "10%" /></t>
 
           
 
