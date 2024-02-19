@@ -1,4 +1,4 @@
-# <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync Logo.webp" width ="150" height = "150"><h1><b>KitchenSync</b></h1>
+# <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync Logo.webp" width ="250" height = "250"><h1><b>KitchenSync</b></h1>
 
 ***
 
@@ -44,15 +44,15 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"  height = "10%" width = "10%" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg"  height = "10%" width = "10%" /></t>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"  height = "10%" width = "10%" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height = "10%" width = "10%" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height = "10%" width = "10%" />
           
 
 ### Databases
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"  height = "10%" width = "10%" />
 
 ### Libraries
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height = "10%" width = "10%" />
           
           
  
