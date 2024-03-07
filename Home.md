@@ -80,14 +80,20 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA) 
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA)| <a id = "raw-url" href = "https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA" >Click here to download mp4 File
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+
+2. [Watch Deliverable 2 Presentation Video]() 
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Demo 1]()
 
 
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2024S-neon-nomads/blob/main/schedulee.png)
+2. [Sprint 2 Burndown Chart and Completed Tasks]()
 
 ### Team Working Agreement
 
@@ -95,6 +101,13 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 
 ***
+
+### Architecture Diagram
+
+[Conceptual Architecture Diagram]()| [Sequence Diagram]()
+
+***
+
 
 
 ## Additional Project Artifacts
@@ -107,3 +120,14 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 [Persona 3](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Michelle.pdf)
 <br/>
 [Persona 4](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Diego.pdf)
+
+
+### User Stories
+
+[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
+### Acceptance Criteria
+[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+
+### Application Test Cases
+[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
