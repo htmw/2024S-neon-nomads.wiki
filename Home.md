@@ -85,9 +85,13 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 2 Presentation Video]() 
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/)
 <br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1]()
+
+1. [Watch Deliverable 2 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA)| <a id = "raw-url" href = "https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA" >Click here to download mp4 File
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks
@@ -104,7 +108,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ### Architecture Diagram
 
-[Conceptual Architecture Diagram]()| [Sequence Diagram]()
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-neon-nomads/blob/main/)| [Sequence Diagram](https://github.com/htmw/2024S-neon-nomads/blob/main/ )
 
 ***
 
@@ -127,7 +131,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 [View User Stories Spreadsheet as PDF](/https://github.com/htmw/2024S-neon-nomads/blob/main/Userstories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Userstories.docx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/Acceptance) | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/Acceptance) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/">Download Test Cases as Excel Workbook</a>
