@@ -81,6 +81,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA)| <a id = "raw-url" href = "https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA" >Click here to download mp4 File
+<br/>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
@@ -90,6 +91,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 <br />2c. [Watch Demo 1]()
 
 2. [Watch Deliverable 2 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA)| <a id = "raw-url" href = "" >Click here to download mp4 File
+<br/>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
