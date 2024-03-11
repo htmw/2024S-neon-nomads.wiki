@@ -128,7 +128,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF](/https://github.com/htmw/2024S-neon-nomads/blob/main/Userstories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Userstories.docx">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/Userstories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Userstories.docx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/Acceptance Criteria.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Acceptance Criteria.docx">Download Acceptance Criteria as Excel Workbook</a>
