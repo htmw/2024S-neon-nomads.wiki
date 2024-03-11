@@ -124,10 +124,10 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](/https://github.com/htmw/2024S-neon-nomads/blob/main/Userstories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Userstories.docx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
-[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/Acceptance) | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
 [View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
