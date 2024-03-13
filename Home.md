@@ -84,10 +84,10 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-. [Watch Deliverable 2 Presentation Video]() 
+. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=_ha0AfTdWMg) 
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/)
 <br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 1]()
+<br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=gLpdos86qNc&ab_channel=NeonNomands)
 
 2. [Watch Deliverable 2 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA)| <a id = "raw-url" href = "" >Click here to download mp4 File
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/)
