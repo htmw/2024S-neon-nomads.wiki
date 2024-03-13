@@ -120,13 +120,14 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Cael.pdf)
+[Persona 1](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Cael.png)
+)
 <br/>
-[Persona 2](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Zhou.pdf)
+[Persona 2](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Ella.png)
 <br/> 
-[Persona 3](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Michelle.pdf)
+[Persona 3](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Michelle.png)
 <br/>
-[Persona 4](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Diego.pdf)
+[Persona 4](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Diego.png)
 
 
 ### User Stories
