@@ -121,7 +121,6 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ### Product Personas
 [Persona 1](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Cael.png)
-)
 <br/>
 [Persona 2](https://github.com/htmw/2024S-neon-nomads/blob/main/Personas/Ella.png)
 <br/> 
