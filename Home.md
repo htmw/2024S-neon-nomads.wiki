@@ -20,7 +20,7 @@ KitchenSync is designed for busy individuals, families, and small firms that str
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Shashank.jpg" width="250" height = "400"><br />Shashank Akavaram(<a href="mailto:student pace email id">sa66081n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sasank.jpg" width="250" height = "400"><br />Sasank Chaudhary(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sasank.jpg" width="250" height = "400"><br />Sasank Nannapaneni(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/sujitha.jpg" width="250" height = "400"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc87507n@pace.edu</a>)</td> 
   </tr>
 <tr>
