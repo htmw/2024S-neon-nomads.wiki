@@ -80,12 +80,12 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA)| <a id = "raw-url" href = "https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA" >Click here to download mp4 File
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Deliverable1_Video.mp4" >Click here to download mp4 File
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync_PPT1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
-2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=_ha0AfTdWMg)| <a id = "raw-url" href = "" >Click here to download mp4 File
+2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=_ha0AfTdWMg)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/KitchenSync%20Deliverable%202.mp4" >Click here to download mp4 File
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync%20ppt.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync%20ppt.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=gLpdos86qNc&ab_channel=NeonNomands)
