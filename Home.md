@@ -81,13 +81,13 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA)| <a id = "raw-url" href = "https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA" >Click here to download mp4 File
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync_PPT1.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
 2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=_ha0AfTdWMg)| <a id = "raw-url" href = "" >Click here to download mp4 File
-<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync%20ppt.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync%20ppt.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync%20ppt.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync%20ppt.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=gLpdos86qNc&ab_channel=NeonNomands)
 <br />2d. [Watch Retrospective 2](https://www.youtube.com/watch?v=Lmjyp9Iyy3I)
 
@@ -99,7 +99,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ### Team Working Agreement
 
-[TeamWorkingAgreement.pdf](https://github.com/htmw/2024S-neon-nomads/blob/main/TeamWorkingAgreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/TeamWorkingAgreement.docx">Download Team Working Agreement as Word Document</a>
+[TeamWorkingAgreement.pdf](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/TeamWorkingAgreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/TeamWorkingAgreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
@@ -129,10 +129,10 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/Userstories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Userstories.docx">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/Userstories.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/Userstories.docx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Acceptance%20Criteria.docx">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/Acceptance%20Criteria.docx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/TestCases.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Test Cases.docx">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/TestCases.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/Test Cases.docx">Download Test Cases as Excel Workbook</a>
