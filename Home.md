@@ -51,7 +51,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
           
 
 ### Databases
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"  height = "10%" width = "10%" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" height = "10%" width = "10%" />
 
 ### Libraries
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height = "10%" width = "10%" />
