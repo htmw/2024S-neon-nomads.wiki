@@ -95,7 +95,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2024S-neon-nomads/blob/main/schedulee.png)
-2. [Sprint 2 Burndown Chart and Completed Tasks]()
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024S-neon-nomads/blob/main/Burndown_Backlog.pdf)
 
 ### Team Working Agreement
 
