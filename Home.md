@@ -55,8 +55,13 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ### Libraries
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height = "10%" width = "10%" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg"  height = "10%" width = "10%" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height = "10%" width = "10%" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height = "10%" width = "10%"/>
           
           
+          
+                    
  
 ### Tools          
           
