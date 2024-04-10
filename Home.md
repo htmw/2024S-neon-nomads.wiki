@@ -13,37 +13,37 @@ KitchenSync is designed for busy individuals, families, and small firms that str
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Hemanvitha.jpg" width="250" height="400"><br />
+      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Hemanvitha.jpg" width="150" height="300"><br />
       Hemanvitha Mylapalli(<a href="mailto:hm18290n@pace.edu">hm18290n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Kapil.jpg" width="250" height="400"><br />
+      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Kapil.jpg" width="150" height="300"><br />
       Yuga Kapil Krishna Maytharametla(<a href="mailto:ym17761n@pace.edu">ym17761n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Neha.jpg" width="250" height="400"><br />
+      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Neha.jpg" width="150" height="300"><br />
       Neha Srinivasaiah(<a href="mailto:ns4177n@pace.edu">ns4177n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Shashank.jpg" width="250" height="400"><br />
+      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Shashank.jpg" width="150" height="300"><br />
       Shashank Akavaram(<a href="mailto:sa66081n@pace.edu">sa66081n@pace.edu</a>)
     </td>
   </tr>
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sasank.jpg" width="250" height="400"><br />
+      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sasank.jpg" width="150" height="300"><br />
       Sasank Nannapaneni(<a href="mailto:sn59428n@pace.edu">sn59428n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/sujitha.jpg" width="250" height="400"><br />
+      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/sujitha.jpg" width="150" height="300"><br />
       Sujitha Chethireddy(<a href="mailto:sc87507n@pace.edu">sc87507n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sahithi.jpg" width="250" height="400"><br />
+      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sahithi.jpg" width="150" height="300"><br />
       Bala Sahithi Kamana(<a href="mailto:bk76557n@pace.edu">bk76557n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Aditya.jpg" width="250" height="400"><br />
+      <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Aditya.jpg" width="150" height="300"><br />
       Aditya Nitin Gadhave(<a href="mailto:ag92338n@pace.edu">ag92338n@pace.edu</a>)
     </td>
   </tr>
@@ -61,25 +61,24 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 ### Programming Languages and Frameworks
 
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"  height = "10%" width = "10%" /></t>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"  height = "10%" width = "10%" /></t>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg"  height = "10%" width = "10%" /></t>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height = "10%" width = "10%" /></t>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"  height = "10%" width = "10%" /></t>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg"  height = "10%" width = "10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"  height = "10%" width = "10%" />Python</t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"  height = "10%" width = "10%" />Javascript</t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg"  height = "10%" width = "10%" />HTML</t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height = "10%" width = "10%" />CSS</t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg"  height = "10%" width = "10%" />Flask</t>
           
 
           
 
 ### Databases
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" height = "10%" width = "10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" height = "10%" width = "10%" />SQLite</t>
           
           
 
 ### Libraries
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height = "10%" width = "10%" /></t>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height = "10%" width = "10%" /></t>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" height = "10%" width = "10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height = "10%" width = "10%" />Scikit Learn</t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height = "10%" width = "10%" />Tensorflow</t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" height = "10%" width = "10%" />Keras</t>
           
           
 
@@ -90,10 +89,10 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
  
 ### Tools          
           
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"  height = "10%" width = "10%" />   
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height = "10%" width = "10%" /></t>
-<img src="https://github.com/htmw/2024S-neon-nomads/blob/main/github.png" height = "10%" width ="10%" /></t>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" height = "10%" width = "10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"  height = "10%" width = "10%" />VSCode</t>   
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height = "10%" width = "10%" />Jira</t>
+<img src="https://github.com/htmw/2024S-neon-nomads/blob/main/github.png" height = "10%" width ="10%" />Github</t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" height = "10%" width = "10%" />Anaconda</t>
           
           
 
