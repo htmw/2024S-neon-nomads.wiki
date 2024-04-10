@@ -12,7 +12,7 @@ KitchenSync is designed for busy individuals, families, and small firms that str
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center">
+    <td align="center" >
       <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Hemanvitha.jpg" width="150" height="300"><br />
       Hemanvitha Mylapalli(<a href="mailto:hm18290n@pace.edu">hm18290n@pace.edu</a>)
     </td>
@@ -61,7 +61,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 ### Programming Languages and Frameworks
 
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"  height = "10%" width = "10%" />Python</t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"  height = "10%" width = "10%" /></br>Python</t>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"  height = "10%" width = "10%" />Javascript</t>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg"  height = "10%" width = "10%" />HTML</t>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height = "10%" width = "10%" />CSS</t>
