@@ -93,12 +93,12 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=_ha0AfTdWMg)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/KitchenSync%20Deliverable%202.mp4" >Click here to download mp4 File</a>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync%20ppt.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync%20ppt.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync%20.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=gLpdos86qNc&ab_channel=NeonNomands) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Demo1.mp4" > Click here to download mp4 File</a>
 <br />2d. [Watch Retrospective 2](https://www.youtube.com/watch?v=Lmjyp9Iyy3I) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective%202.mp4" > Click here to download mp4 File</a>
 
 
-2. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=F452wfrObOk)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/" >Click here to download mp4 File</a>
+2. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=F452wfrObOk)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/KitchenSync%20Deliverable%203.mp4" >Click here to download mp4 File</a>
 <br />2a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync%20.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync%20.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 3](https://youtu.be/AjVcFwOYhrc) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/LiveDemo.mp4" > Click here to download mp4 File</a>
