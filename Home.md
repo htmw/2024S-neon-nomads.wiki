@@ -110,7 +110,8 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2024S-neon-nomads/blob/main/schedulee.png)
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024S-neon-nomads/blob/main/Burndown_Backlog.pdf)
-3. [Sprint 3 Burndown Chart]()
+3. [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-neon-nomads/blob/main/Burndown3.png)
+
 
 ### Team Working Agreement
 
