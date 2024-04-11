@@ -50,7 +50,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
           
 
 ### Databases
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" height = "10%" width = "10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height = "10%" width = "10%" /></t>
           
           
 
