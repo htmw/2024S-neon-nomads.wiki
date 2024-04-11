@@ -66,12 +66,11 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
           
                     
  
-### Tools          
-          
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"  height = "10%" width = "10%" /></t>   
+### Tools            
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height = "10%" width = "10%" /></t>
 <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/github.png" height = "10%" width ="10%" /></t>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" height = "10%" width = "10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"  height = "10%" width = "10%" /></t> 
           
           
 
