@@ -36,6 +36,12 @@ KitchenSync is designed for busy individuals, families, and small firms that str
 Imagine a system that knows your kitchen or grocery shelf as well as you do, maybe even a bit better. That's what we're creating with the Food Inventory Management System (FIMS) — a web application specially designed to tackle the unique hurdles of managing perishable goods. Our blend of modern technology, including the dynamic React for the frontend, the powerful Spring Boot for the backend, and the reliable MySQL for data management, is all about bringing efficiency, freshness, and waste reduction into the food inventory management process.
 
 ***
+### Technical Paper
+
+<a id = "raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/KitchenSyncTechPaper.docx">Download Technical Paper as Word Document</a>
+<a id = "raw-url" hred="https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSyncTechPaper.pdf">Download Technical Paper as PDF</a>
+
+***
 
 ### Programming Languages and Frameworks
 
@@ -95,18 +101,22 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync%20ppt.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync%20ppt.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=gLpdos86qNc&ab_channel=NeonNomands) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Demo1.mp4" > Click here to download mp4 File</a>
-<br />2d. [Watch Retrospective 2](https://www.youtube.com/watch?v=Lmjyp9Iyy3I) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective%202.mp4" > Click here to download mp4 File</a>
-<br />2e. [Sprint 2 Source Code](https://github.com/htmw/2024S-neon-nomads/tree/main/Sprint2)
+<br />2d. [Sprint 2 Source Code](https://github.com/htmw/2024S-neon-nomads/tree/main/Sprint2)
 
 
 3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=F452wfrObOk)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/KitchenSync%20Deliverable%203.mp4" >Click here to download mp4 File</a>
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync%20.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync%20.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [Watch Demo 3](https://youtu.be/AjVcFwOYhrc) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/LiveDemo.mp4" > Click here to download mp4 File</a>
+<br />3d. [Sprint 3 Source Code](https://github.com/htmw/2024S-neon-nomads/tree/main/KitchenSync)
+
+### Retrospective
+
+### Sprint 2
+<br />[Watch Retrospective 2](https://www.youtube.com/watch?v=Lmjyp9Iyy3I) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective%202.mp4" > Click here to download mp4 File</a>
+
+### Sprint 3
 <br />3d. [Watch Retrospective 3](https://youtu.be/QOAL5cY-s8o) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective3.mp4" > Click here to download mp4 File</a>
-<br />3e. [Sprint 3 Source Code](https://github.com/htmw/2024S-neon-nomads/tree/main/KitchenSync)
-
-
 
 ### Sprint Burndown Charts and Completed Tasks
 
