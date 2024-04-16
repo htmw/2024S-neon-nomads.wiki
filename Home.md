@@ -28,8 +28,8 @@ KitchenSync is designed for busy individuals, families, and small firms that str
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Aditya.jpg" width="250" height = "400"><br />Aditya Nitin Gadhave(<a href="mailto:student pace email id">ag92338n@pace.edu</a>)</td>
   </tr>
 </table>
-***
 
+***
 ## Project Design
 
 
@@ -116,7 +116,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 <br />[Watch Retrospective 2](https://www.youtube.com/watch?v=Lmjyp9Iyy3I) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective%202.mp4" > Click here to download mp4 File</a>
 
 ### Sprint 3
-<br />3d. [Watch Retrospective 3](https://youtu.be/QOAL5cY-s8o) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective3.mp4" > Click here to download mp4 File</a>
+<br />[Watch Retrospective 3](https://youtu.be/QOAL5cY-s8o) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective3.mp4" > Click here to download mp4 File</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 
