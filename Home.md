@@ -39,7 +39,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 ### Technical Paper
 
 <a id = "raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/KitchenSyncTechPaper.docx">Download Technical Paper as Word Document</a>
-<a id = "raw-url" hred="https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSyncTechPaper.pdf">Download Technical Paper as PDF</a>
+<a id = "raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSyncTechPaper.pdf">Download Technical Paper as PDF</a>
 
 ***
 
