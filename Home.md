@@ -90,12 +90,14 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ## CS691 - Fall 2022 Deliverables
 
+## Sprint 1
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Deliverable1_Video.mp4" >Click here to download mp4 File</a>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync_PPT1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
+## Sprint 2
 
 2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=_ha0AfTdWMg)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/KitchenSync%20Deliverable%202.mp4" >Click here to download mp4 File</a>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync%20ppt.pdf)
