@@ -118,7 +118,6 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 <br />3d. [Sprint 3 Source Code](https://github.com/htmw/2024S-neon-nomads/tree/main/KitchenSync)
 
 ### Retrospective
-
 ### Sprint 2
 <br />[Watch Retrospective 2](https://www.youtube.com/watch?v=Lmjyp9Iyy3I) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective%202.mp4" > Click here to download mp4 File</a>
 ### Sprint 3
