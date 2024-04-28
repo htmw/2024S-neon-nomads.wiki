@@ -21,7 +21,7 @@ KitchenSync is designed for busy individuals, families, and small firms that str
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Shashank.jpg" width="250" height = "400"><br />Shashank Akavaram(<a href="mailto:student pace email id">sa66081n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sasank.jpg" width="250" height = "400"><br />Sasank Nannapaneni(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/sujitha.jpg" width="250" height = "400"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc87507n@pace.edu</a>)</td> 
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/commit/c659883f2306787615c5387c6a5961e53e124f70#diff-091dd1c1421a0a8e1ec4a14784dd8580b32d3403d26902b854f4702dba18e5a4" width="250" height = "400"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc87507n@pace.edu</a>)</td> 
   </tr>
 <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sahithi.jpg" width="250" height = "400"><br />Bala Sahithi Kamana(<a href="mailto:student pace email id">bk76557n@pace.edu</a>)</td>
