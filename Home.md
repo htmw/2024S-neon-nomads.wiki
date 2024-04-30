@@ -1,4 +1,4 @@
-# <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/KitchenSync Logo.webp" width ="250" height = "250"><h1><b>KitchenSync</b></h1>
+# <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Images/logo%20kitchen%20sync.jpeg" width ="250" height = "250"><h1><b>KitchenSync</b></h1>
 
 ***
 
