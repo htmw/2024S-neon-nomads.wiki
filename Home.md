@@ -35,12 +35,12 @@ KitchenSync is designed for busy individuals, families, and small firms that str
 
 Imagine a system that knows your kitchen or grocery shelf as well as you do, maybe even a bit better. That's what we're creating with the Food Inventory Management System (FIMS) — a web application specially designed to tackle the unique hurdles of managing perishable goods. Our blend of modern technology, including the dynamic React for the frontend, the powerful Spring Boot for the backend, and the reliable MySQL for data management, is all about bringing efficiency, freshness, and waste reduction into the food inventory management process.
 
-| <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/home%20page.jpeg" width = "300px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/log%20in%20page.jpeg" width = "300px" height = "250px"> |
+| <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/home%20page.jpeg" width = "350px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/log%20in%20page.jpeg" width = "350px" height = "250px"> |
 | :----------------------------------------: | :---------------------------------------------: |
-| <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/Dash%20board%20page.jpeg" width = "300px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/predict%20the%20dish%20pg1.jpeg" width = "300px" height = "250px"> |
-| <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/food%20recognizer.png" width = "300px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/food%20analysis%20page.png" width = "300px" height = "250px"> |
+| <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/Dash%20board%20page.jpeg" width = "350px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/predict%20the%20dish%20pg1.jpeg" width = "350px" height = "250px"> |
+| <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/food%20recognizer.png" width = "350px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/food%20analysis%20page.png" width = "350px" height = "250px"> |
 | :----------------------------------------: | :---------------------------------------------: |
-| <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/Nutrional%20facts%20page.png" width = "300px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/COOK%20BOOK%20page.png" width = "300px" height = "250px"> |
+| <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/Nutrional%20facts%20page.png" width = "350px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/COOK%20BOOK%20page.png" width = "350px" height = "250px"> |
 
 
 ***
