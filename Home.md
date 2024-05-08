@@ -39,7 +39,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 | :----------------------------------------: | :---------------------------------------------: |
 | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/Dash%20board%20page.jpeg" width = "350px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/predict%20the%20dish%20pg1.jpeg" width = "350px" height = "250px"> |
 | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/food%20recognizer.png" width = "350px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/food%20analysis%20page.png" width = "350px" height = "250px"> |
-| <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/Nutrional%20facts%20page.png" width = "350px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/COOK%20BOOK%20page.png" width = "350px" height = "250px"> |
+| <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/Nutrional%20facts%20page.png" width = "350px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/COOK%20BOOK%20page.png" width = "350px" height = "250px"> | <img src= "https://github.com/htmw/2024S-neon-nomads/blob/main/Images/video%20recommendation%20page.jpeg" width = "350px" height = "250px"> |
 
 
 ***
