@@ -46,8 +46,8 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 ***
 ### Technical Paper
 
-<a id = "raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/KitchenSyncTechPaper.docx">Download Technical Paper as Word Document</a> |
-<a id = "raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSyncTechPaper.pdf">Download Technical Paper as PDF</a>
+<a id = "raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/KitchenSyncTechnical%20Paper.docx">Download Technical Paper as Word Document</a> |
+<a id = "raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSyncTechnical%20Paper.pdf">Download Technical Paper as PDF</a>
 
 ***
 
@@ -82,7 +82,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
  
 ### Tools            
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height = "10%" width = "10%" /></t>
-<img src="https://github.com/htmw/2024S-neon-nomads/blob/main/github.png" height = "10%" width ="10%" /></t>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" height = "10%" width ="10%" /></t>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" height = "10%" width = "10%" /></t>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"  height = "10%" width = "10%" /></t> 
           
@@ -103,13 +103,13 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/aq20ZepEiyY?si=ghelX2uJPr7smBZA)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Deliverable1_Video.mp4" >Click here to download mp4 File</a>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync_PPT1.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync_PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/Sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 ## Sprint 2
 
 2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=_ha0AfTdWMg)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/KitchenSync%20Deliverable%202.mp4" >Click here to download mp4 File</a>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync%20ppt.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync%20ppt.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/Sprint2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=gLpdos86qNc&ab_channel=NeonNomands) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Demo1.mp4" > Click here to download mp4 File</a>
 <br />2d. [Sprint 2 Source Code](https://github.com/htmw/2024S-neon-nomads/tree/main/Sprint2)
 
@@ -117,21 +117,32 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=F452wfrObOk)| <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/KitchenSync%20Deliverable%203.mp4" >Click here to download mp4 File</a>
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSync%20.pdf)
-<br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/KitchenSync%20.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/Sprint3.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [Watch Demo 3](https://youtu.be/AjVcFwOYhrc) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/LiveDemo.mp4" > Click here to download mp4 File</a>
-<br />3d. [Sprint 3 Source Code](https://github.com/htmw/2024S-neon-nomads/tree/main/KitchenSync)
+<br />3d. [Sprint 3 Source Code](https://github.com/htmw/2024S-neon-nomads/tree/main/Sprint3)
+
+## Sprint 4
+
+4. [Watch Deliverable 4 Presentation Video]()| <a id = "raw-url" href = "" >Click here to download mp4 File</a>
+<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/Sprint4.pdf)
+<br />4b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/Sprint4.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br />4c. [Watch Demo 4](https://youtu.be/AjVcFwOYhrc) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Live%20application%20demo%20final%20sprint.mp4" > Click here to download mp4 File</a>
+<br />4d. [Sprint 4 Source Code](https://github.com/htmw/2024S-neon-nomads/tree/main/Sprint4)
 
 ### Retrospective
 ### Sprint 2
 <br />[Watch Retrospective 2](https://www.youtube.com/watch?v=Lmjyp9Iyy3I) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective%202.mp4" > Click here to download mp4 File</a>
 ### Sprint 3
 <br />[Watch Retrospective 3](https://youtu.be/QOAL5cY-s8o) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective3.mp4" > Click here to download mp4 File</a>
+### Sprint 4
+<br />[Watch Retrospective 4]() | <a id = "raw-url" href = "" > Click here to download mp4 File</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Completed Tasks](https://github.com/htmw/2024S-neon-nomads/blob/main/schedulee.png)
-2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024S-neon-nomads/blob/main/Burndown_Backlog.pdf)
-3. [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-neon-nomads/blob/main/Burndown3.png)
+1. [Sprint 1 Completed Tasks](https://github.com/htmw/2024S-neon-nomads/blob/main/Images/schedulee%202.png)
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/Burndown_Backlog.pdf)
+3. [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-neon-nomads/blob/main/Images/Burndown3.png)
+4. [Sprint 4 Burndown Chart](https://github.com/htmw/2024S-neon-nomads/blob/main/Images/Burndown4.png)
 
 
 ### Team Working Agreement
