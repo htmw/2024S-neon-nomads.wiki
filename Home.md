@@ -123,10 +123,10 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 ## Sprint 4
 
-4. [Watch Deliverable 4 Presentation Video]()| <a id = "raw-url" href = "" >Click here to download mp4 File</a>
+4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=nXvtKYOWAHs)| <a id = "raw-url" href = "" >Click here to download mp4 File</a>
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/Sprint4.pdf)
 <br />4b. <a id="raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Presentations/Sprint4.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br />4c. [Watch Demo 4](https://youtu.be/AjVcFwOYhrc) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Live%20application%20demo%20final%20sprint.mp4" > Click here to download mp4 File</a>
+<br />4c. [Watch Demo 4](https://www.youtube.com/watch?v=muqRseLww-M) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Live%20application%20demo%20final%20sprint.mp4" > Click here to download mp4 File</a>
 <br />4d. [Sprint 4 Source Code](https://github.com/htmw/2024S-neon-nomads/tree/main/Sprint4)
 
 ### Retrospective
