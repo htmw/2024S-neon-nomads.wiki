@@ -135,7 +135,7 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 ### Sprint 3
 <br />[Watch Retrospective 3](https://youtu.be/QOAL5cY-s8o) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective3.mp4" > Click here to download mp4 File</a>
 ### Sprint 4
-<br />[Watch Retrospective 4]() | <a id = "raw-url" href = "" > Click here to download mp4 File</a>
+<br />[Watch Retrospective 4](https://youtu.be/0eFW4dIDWts) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Videos/Retrospective4.mp4" > Click here to download mp4 File</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 
