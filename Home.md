@@ -44,10 +44,18 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 
 ***
-### Technical Paper
+### Technical Paper and Manuals
 
+## Technical Paper
 <a id = "raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/KitchenSyncTechnical%20Paper.docx">Download Technical Paper as Word Document</a> |
 <a id = "raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/KitchenSyncTechnical%20Paper.pdf">Download Technical Paper as PDF</a>
+
+## Deployment Manuals
+< a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/Deployment%20Manual.docx"> Download Deployment Manual as Word Document</a> | < a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/Deployment%20Manual.pdf"> View Deployment Manual as PDF</a>
+
+## User Manual
+< a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/User%20Manual.docx"> Download User Manual as Word Document</a> | < a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/PDFs/User%20Manual.pdf"> View User Manual as PDF</a>
+
 
 ***
 
