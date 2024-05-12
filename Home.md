@@ -1,5 +1,6 @@
 # <img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Images/logo%20kitchen%20sync.jpeg" width ="250" height = "250"><h1><b>KitchenSync</b></h1>
 
+Team email: neonnomads@gmail.com
 ***
 
 ## Project Description
@@ -44,7 +45,10 @@ Imagine a system that knows your kitchen or grocery shelf as well as you do, may
 
 
 ***
-### Technical Paper and Manuals
+### Final MVP Video
+[Watch Final MVP Video](https://www.youtube.com/watch?v=muqRseLww-M) | <a id = "raw-url" href = "https://github.com/htmw/2024S-neon-nomads/blob/main/Live%20application%20demo%20final%20sprint.mp4" > Click here to download mp4 File</a>
+
+### Application Manuals
 
 ## Technical Paper
 <a id = "raw-url" href="https://github.com/htmw/2024S-neon-nomads/blob/main/Documents/KitchenSyncTechnical%20Paper.docx">Download Technical Paper as Word Document</a> |
