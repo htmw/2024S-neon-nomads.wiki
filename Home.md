@@ -15,18 +15,18 @@ KitchenSync is designed for busy individuals, families, and small firms that str
   <tr>
 
 
- <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Hemanvitha.jpg" width="250" height = "400"><br />Hemanvitha Mylapalli(<a href="hm18290n@pace.edu">hm18290n@pace.edu</a>)(<a href = "hemanvitham@gmail.com"></a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Kapil.jpg" width="250" height = "400"><br />Yuga Kapil Krishna Maytharametla(<a href="mailto:student pace email id">ym17761n@pace.edu</a>)(<a href = "kapilkrishna017@gmail.com"></a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Neha.jpg" width="250" height = "400"><br />Neha Srinivasaiah(<a href="mailto:student pace email id">ns4177n@pace.edu</a>)(<a href = "Srinivasaiahneha@gmail.com"></a>)</td>
+ <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Hemanvitha.jpg" width="250" height = "400"><br />Hemanvitha Mylapalli(<a href="hm18290n@pace.edu">hm18290n@pace.edu</a>)(<a href = "hemanvitham@gmail.com">hemanvitham@gmail.com</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Kapil.jpg" width="250" height = "400"><br />Yuga Kapil Krishna Maytharametla(<a href="mailto:student pace email id">ym17761n@pace.edu</a>)(<a href = "kapilkrishna017@gmail.com">kapilkrishna017@gmail.com</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Neha.jpg" width="250" height = "400"><br />Neha Srinivasaiah(<a href="mailto:student pace email id">ns4177n@pace.edu</a>)(<a href = "Srinivasaiahneha@gmail.com">Srinivasaiahneha@gmail.com</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Shashank.jpg" width="250" height = "400"><br />Shashank Akavaram(<a href="mailto:student pace email id">sa66081n@pace.edu</a>)(<a href = "shashiprize0@gmail.com"></a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sasank.jpg" width="250" height = "400"><br />Sasank Nannapaneni(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)(<a href = "sasankn42@gmail.com"></a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/sujitha.jpg" width="250" height = "400"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc87507n@pace.edu</a>)(<a href = "sujitha.chethireddy@gmail.com"></a>)</td> 
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Shashank.jpg" width="250" height = "400"><br />Shashank Akavaram(<a href="mailto:student pace email id">sa66081n@pace.edu</a>)(<a href = "shashiprize0@gmail.com">hashiprize0@gmail.com</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sasank.jpg" width="250" height = "400"><br />Sasank Nannapaneni(<a href="mailto:student pace email id">sn59428n@pace.edu</a>)(<a href = "sasankn42@gmail.com">sasankn42@gmail.com</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/sujitha.jpg" width="250" height = "400"><br />Sujitha Chethireddy(<a href="mailto:student pace email id">sc87507n@pace.edu</a>)(<a href = "sujitha.chethireddy@gmail.com">sujitha.chethireddy@gmail.com</a>)</td> 
   </tr>
 <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sahithi.jpg" width="250" height = "400"><br />Bala Sahithi Kamana(<a href="mailto:student pace email id">bk76557n@pace.edu</a>)(<a href = "balasahithi04@gmail.com"></a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Aditya.jpg" width="250" height = "400"><br />Aditya Nitin Gadhave(<a href="mailto:student pace email id">ag92338n@pace.edu</a>)(<a href = "adityagadhave74@gmail.com"></a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Sahithi.jpg" width="250" height = "400"><br />Bala Sahithi Kamana(<a href="mailto:student pace email id">bk76557n@pace.edu</a>)(<a href = "balasahithi04@gmail.com">balasahithi04@gmail.com</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-neon-nomads/blob/main/Team%20Members/Aditya.jpg" width="250" height = "400"><br />Aditya Nitin Gadhave(<a href="mailto:student pace email id">ag92338n@pace.edu</a>)(<a href = "adityagadhave74@gmail.com">adityagadhave74@gmail.com</a>)</td>
   </tr>
 </table>
 
